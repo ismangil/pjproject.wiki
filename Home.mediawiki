@@ -1,15 +1,11 @@
-{{{#!table style="border: none" align="center"
-  {{{#!td align=left valign=top style="border: none; font-size: 150%; "
 '''Getting Started'''
-{{{#!div align=left style="font-size: 70%;"
  * [[span([wiki:Getting-Started Getting Started with PJSIP],title=This will guide you to get PJSIP up and running in all platforms that we support,style=font-size: 140%; font-weight: 400; bottom-padding: 2em;)]]: start here.
  * New [[span([http://www.pjsip.org/docs/book-latest/html/index.html PJSUA2 Book],title=This will guide your development using PJSUA2 API,style=font-size: 140%; font-weight: 400; bottom-padding: 2em;)]]: start your development here
  * [[span([wiki:Video_Users_Guide Video User's Guide],title=describes how to use the video feature with PJSIP.)]]
  * [[span([wiki:PJSIP-Datasheet PJSIP Datasheet],title=lists all the supported features.)]]
  * [[span([/roadmap PJSIP Roadmap],title=shows the development plans.)]]
  * [[span([wiki:PJSIP-Detail-License PJSIP License],title=Detail license of PJSIP)]]
- }}}
-  }}}
+
   {{{#!td align=left valign=top style="border: none; font-size: 150%"
 '''Frequently Asked Questions'''
 {{{#!div align=left style="font-size: 70%;"
@@ -117,5 +113,3 @@ PJNATH:
 
     }}}
 
-  }}}
-}}}
