@@ -1,0 +1,3 @@
+= Audio Upsampling Problem =
+
+Ticket #78 describes problem related to converting sample rate to higher rate. Basically the conversion introduces some noise on some cases. Keep track on this ticket to see if this problem has been fixed.

@@ -1,0 +1,15 @@
+{{{
+#!html
+
+<TABLE border=0 bgcolor=#E6E6E6>
+<TR><TD>
+}}}
+
+Hello world
+
+{{{
+#!html
+
+</TD></TR>
+</TABLE>
+}}}

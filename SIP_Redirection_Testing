@@ -1,0 +1,20 @@
+= PJSUA-LIB SIP Redirection Testing =
+
+This page presents the test vectors for [wiki:SIP_Redirection SIP Redirection] feature of PJSUA-LIB.
+
+== Test Vectors ==
+
+=== Immediate Redirection ===
+ 1. Normal call without redirection
+ 1. 3xx with single Contact header
+   a. Successful scenario
+   a. Failed scenario
+ 1. 3xx with multiple contacts (A, B, and C)
+   a. A success
+   b. A fail, B fail, C success
+   c. A fail, B success
+
+=== Pending Redirection ===
+ 1. 3xx with multiple pending targets (A and B):
+   a. User accepts target
+   a. User rejects target

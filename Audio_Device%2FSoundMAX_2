@@ -1,0 +1,175 @@
+'''[wiki:Audio_Device/Tests Sound Device Tests]'''
+
+'''Table of Contents:'''
+
+[[PageOutline(2-3,,inline)]]
+
+----
+
+= SoundMAX Integrated Digital Audio =
+
+== Hardware ==
+||Name:||SoundMAX Integrated Digital Audio||
+||System:||HP d230 MT (DQ357T) Desktop PC,Windows XP SP2, P4 2.6GHz, 1GB RAM||
+||Vendor:||Intel (0x8086)||
+||Chipset:||!RealTek (0x24C5)||
+||Driver:||Analog Devices, 12/19/2002, ver 5.12.1.3538||
+
+
+== Results ==
+
+=== Test Date: 25/02/2008: ===
+
+Software:
+ * PJMEDIA, !PortAudio WMME, version 0.8-trunk date 25/02/2008, Release version
+
+Results:
+||                      || 8 HKz || 16 KHz || 44.1KHz || 48 KHz ||
+|| Play jitter (min/avg/max)|| 9.996/23.312/30.242 || 9.996/23.311/30.12 || 9.995/23.310/32.420 || 9.995/23.310/30.158 ||
+|| Rec jitter (min/avg/max) || 9.997/23.313/30.106|| 9.997/23.312/31.079 || 9.997/23.311/31.575|| 9.997/23.311/30.082 ||
+|| Drifts (samples/sec) ||  0  ||  0    ||   0      ||   0   ||
+
+==== Test logs ====
+@8KHz:
+{{{
+ 12:37:31.813 os_core_win32. pjlib 0.8.0-trunk for win32 initialized
+ 12:37:31.891      pasound.c PA message: Pa_GetDeviceInfo: Num input channels reported as 65535! Changed to 2.
+ 12:37:31.891      pasound.c PA message: Pa_GetDeviceInfo: Num output channels reported as 65535! Changed to 2.
+ 12:37:31.938      pasound.c PortAudio sound library initialized, status=0
+ 12:37:31.938      pasound.c PortAudio host api count=3
+ 12:37:31.938      pasound.c Sound device count=8
+ 12:37:31.938          pjlib WinNT IOCP I/O Queue created (0085681C)
+ 12:37:31.938      sndtest.c Found 8 devices:
+ 12:37:31.938      sndtest.c  0: Microsoft Sound Mapper - Input (capture=2, playback=0)
+ 12:37:31.954      sndtest.c  1: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:37:31.954      sndtest.c  2: Microsoft Sound Mapper - Output (capture=0, playback=2)
+ 12:37:31.954      sndtest.c  3: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:37:31.954      sndtest.c  4: Primary Sound Capture Driver (capture=2, playback=0)
+ 12:37:31.954      sndtest.c  5: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:37:31.954      sndtest.c  6: Primary Sound Driver (capture=0, playback=2)
+ 12:37:31.954      sndtest.c  7: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:37:31.985      sndtest.c Testing playback device Microsoft Sound Mapper - Output
+ 12:37:31.985      sndtest.c Testing capture device Microsoft Sound Mapper - Input
+ 12:37:32.188      sndtest.c  Please wait while test is in progress (~11 secs)..
+ 12:37:43.297      sndtest.c  Dumping results:
+ 12:37:43.297      sndtest.c   Parameters: clock rate=8000Hz, 80 samples/frame
+ 12:37:43.297      sndtest.c   Playback stream report:
+ 12:37:43.297      sndtest.c    Duration: 9s.990
+ 12:37:43.297      sndtest.c    Frame interval: min=0.001ms, max=30.244ms
+ 12:37:43.297      sndtest.c    Jitter: min=9.996ms, avg=23.312ms, max=30.242ms
+ 12:37:43.297      sndtest.c   Capture stream report:
+ 12:37:43.297      sndtest.c    Duration: 9s.990
+ 12:37:43.297      sndtest.c    Frame interval: min=0.001ms, max=30.109ms
+ 12:37:43.297      sndtest.c    Jitter: min=9.997ms, avg=23.313ms, max=30.106ms
+ 12:37:43.297      sndtest.c   Checking for clock drifts:
+ 12:37:43.297      sndtest.c    No clock drifts is detected
+ 12:37:43.297      sndtest.c  Test completed with some warnings
+}}}
+
+@16KHz:
+{{{
+ 12:38:39.547 os_core_win32. pjlib 0.8.0-trunk for win32 initialized
+ 12:38:39.625      pasound.c PA message: Pa_GetDeviceInfo: Num input channels reported as 65535! Changed to 2.
+ 12:38:39.625      pasound.c PA message: Pa_GetDeviceInfo: Num output channels reported as 65535! Changed to 2.
+ 12:38:39.688      pasound.c PortAudio sound library initialized, status=0
+ 12:38:39.688      pasound.c PortAudio host api count=3
+ 12:38:39.688      pasound.c Sound device count=8
+ 12:38:39.688          pjlib WinNT IOCP I/O Queue created (0085681C)
+ 12:38:39.688      sndtest.c Found 8 devices:
+ 12:38:39.688      sndtest.c  0: Microsoft Sound Mapper - Input (capture=2, playback=0)
+ 12:38:39.688      sndtest.c  1: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:38:39.688      sndtest.c  2: Microsoft Sound Mapper - Output (capture=0, playback=2)
+ 12:38:39.688      sndtest.c  3: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:38:39.688      sndtest.c  4: Primary Sound Capture Driver (capture=2, playback=0)
+ 12:38:39.688      sndtest.c  5: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:38:39.688      sndtest.c  6: Primary Sound Driver (capture=0, playback=2)
+ 12:38:39.688      sndtest.c  7: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:38:39.688      sndtest.c Testing playback device Microsoft Sound Mapper - Output
+ 12:38:39.688      sndtest.c Testing capture device Microsoft Sound Mapper - Input
+ 12:38:39.891      sndtest.c  Please wait while test is in progress (~11 secs)..
+ 12:38:51.000      sndtest.c  Dumping results:
+ 12:38:51.000      sndtest.c   Parameters: clock rate=16000Hz, 160 samples/frame
+ 12:38:51.000      sndtest.c   Playback stream report:
+ 12:38:51.000      sndtest.c    Duration: 9s.990
+ 12:38:51.000      sndtest.c    Frame interval: min=0.002ms, max=30.123ms
+ 12:38:51.000      sndtest.c    Jitter: min=9.996ms, avg=23.311ms, max=30.120ms
+ 12:38:51.000      sndtest.c   Capture stream report:
+ 12:38:51.000      sndtest.c    Duration: 9s.990
+ 12:38:51.000      sndtest.c    Frame interval: min=0.001ms, max=31.081ms
+ 12:38:51.000      sndtest.c    Jitter: min=9.997ms, avg=23.312ms, max=31.079ms
+ 12:38:51.000      sndtest.c   Checking for clock drifts:
+ 12:38:51.000      sndtest.c    No clock drifts is detected
+ 12:38:51.000      sndtest.c  Test completed with some warnings
+}}}
+
+@44.1KHz:
+{{{
+ 12:39:39.157 os_core_win32. pjlib 0.8.0-trunk for win32 initialized
+ 12:39:39.235      pasound.c PA message: Pa_GetDeviceInfo: Num input channels reported as 65535! Changed to 2.
+ 12:39:39.235      pasound.c PA message: Pa_GetDeviceInfo: Num output channels reported as 65535! Changed to 2.
+ 12:39:39.297      pasound.c PortAudio sound library initialized, status=0
+ 12:39:39.297      pasound.c PortAudio host api count=3
+ 12:39:39.297      pasound.c Sound device count=8
+ 12:39:39.297          pjlib WinNT IOCP I/O Queue created (0085681C)
+ 12:39:39.297      sndtest.c Found 8 devices:
+ 12:39:39.297      sndtest.c  0: Microsoft Sound Mapper - Input (capture=2, playback=0)
+ 12:39:39.297      sndtest.c  1: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:39:39.297      sndtest.c  2: Microsoft Sound Mapper - Output (capture=0, playback=2)
+ 12:39:39.297      sndtest.c  3: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:39:39.297      sndtest.c  4: Primary Sound Capture Driver (capture=2, playback=0)
+ 12:39:39.297      sndtest.c  5: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:39:39.297      sndtest.c  6: Primary Sound Driver (capture=0, playback=2)
+ 12:39:39.297      sndtest.c  7: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:39:39.297      sndtest.c Testing playback device Microsoft Sound Mapper - Output
+ 12:39:39.297      sndtest.c Testing capture device Microsoft Sound Mapper - Input
+ 12:39:39.500      sndtest.c  Please wait while test is in progress (~11 secs)..
+ 12:39:50.610      sndtest.c  Dumping results:
+ 12:39:50.610      sndtest.c   Parameters: clock rate=44100Hz, 441 samples/frame
+ 12:39:50.610      sndtest.c   Playback stream report:
+ 12:39:50.610      sndtest.c    Duration: 9s.990
+ 12:39:50.610      sndtest.c    Frame interval: min=0.003ms, max=32.423ms
+ 12:39:50.610      sndtest.c    Jitter: min=9.995ms, avg=23.310ms, max=32.420ms
+ 12:39:50.610      sndtest.c   Capture stream report:
+ 12:39:50.610      sndtest.c    Duration: 9s.990
+ 12:39:50.610      sndtest.c    Frame interval: min=0.001ms, max=31.578ms
+ 12:39:50.610      sndtest.c    Jitter: min=9.997ms, avg=23.311ms, max=31.575ms
+ 12:39:50.610      sndtest.c   Checking for clock drifts:
+ 12:39:50.610      sndtest.c    No clock drifts is detected
+ 12:39:50.610      sndtest.c  Test completed with some warnings
+}}}
+
+@48KHz:
+{{{
+ 12:40:37.766 os_core_win32. pjlib 0.8.0-trunk for win32 initialized
+ 12:40:37.844      pasound.c PA message: Pa_GetDeviceInfo: Num input channels reported as 65535! Changed to 2.
+ 12:40:37.844      pasound.c PA message: Pa_GetDeviceInfo: Num output channels reported as 65535! Changed to 2.
+ 12:40:37.907      pasound.c PortAudio sound library initialized, status=0
+ 12:40:37.907      pasound.c PortAudio host api count=3
+ 12:40:37.907      pasound.c Sound device count=8
+ 12:40:37.907          pjlib WinNT IOCP I/O Queue created (0085681C)
+ 12:40:37.907      sndtest.c Found 8 devices:
+ 12:40:37.907      sndtest.c  0: Microsoft Sound Mapper - Input (capture=2, playback=0)
+ 12:40:37.907      sndtest.c  1: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:40:37.907      sndtest.c  2: Microsoft Sound Mapper - Output (capture=0, playback=2)
+ 12:40:37.907      sndtest.c  3: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:40:37.907      sndtest.c  4: Primary Sound Capture Driver (capture=2, playback=0)
+ 12:40:37.907      sndtest.c  5: SoundMAX Digital Audio (capture=2, playback=0)
+ 12:40:37.907      sndtest.c  6: Primary Sound Driver (capture=0, playback=2)
+ 12:40:37.907      sndtest.c  7: SoundMAX Digital Audio (capture=0, playback=2)
+ 12:40:37.922      sndtest.c Testing playback device Microsoft Sound Mapper - Output
+ 12:40:37.922      sndtest.c Testing capture device Microsoft Sound Mapper - Input
+ 12:40:38.141      sndtest.c  Please wait while test is in progress (~11 secs)..
+ 12:40:49.282      sndtest.c  Dumping results:
+ 12:40:49.282      sndtest.c   Parameters: clock rate=48000Hz, 480 samples/frame
+ 12:40:49.282      sndtest.c   Playback stream report:
+ 12:40:49.282      sndtest.c    Duration: 10s.020
+ 12:40:49.282      sndtest.c    Frame interval: min=0.003ms, max=30.161ms
+ 12:40:49.282      sndtest.c    Jitter: min=9.995ms, avg=23.310ms, max=30.158ms
+ 12:40:49.282      sndtest.c   Capture stream report:
+ 12:40:49.282      sndtest.c    Duration: 10s.020
+ 12:40:49.282      sndtest.c    Frame interval: min=0.002ms, max=30.085ms
+ 12:40:49.282      sndtest.c    Jitter: min=9.997ms, avg=23.311ms, max=30.082ms
+ 12:40:49.282      sndtest.c   Checking for clock drifts:
+ 12:40:49.282      sndtest.c    No clock drifts is detected
+ 12:40:49.282      sndtest.c  Test completed with some warnings
+}}}

@@ -1,0 +1,82 @@
+= Using VoIP Audio Services (VAS) in PJSIP =
+[[TracNav(Getting-Started/TOC)]]
+
+[[BR]]
+'''Table of Contents'''
+[[PageOutline(2-3,,inline)]]
+
+[[BR]]
+
+
+
+VoIP Audio Services API is a secure single utility interface to audio services on the S60 platform, which allows control of audio by 3rd party VoIP client applications. It provides high level access to audio device making possible to play and record audio, play DTMF and ring tones, configure supported codecs, adjust microphone gain, volume level, and switch audio routing between private and public output device. It removes the need for use of Audio Proxy Server (APS) on S60 3rd Edition, Feature Pack 1 and Feature Pack 2 and largely extends its feature set. (quoted from [http://wiki.forum.nokia.com/index.php/VoIP_Audio_Service_API Nokia wiki page on VAS]).
+
+VAS shares the same benefits as [wiki:APS APS], i.e: low latency, audio-routing, and built-in echo canceller. VAS is available for almost all S60 3rd ed (except plain/MR) and S60 5th ed devices, while APS is available only for all S60 3rd ed (plain/MR, FP1, FP2) devices, also it is marked as obsolete or no longer maintained.
+
+
+== Requirements ==
+To build PJSIP with VAS support, we need:
+ 1. Successfully build non-APS/VAS PJSIP as described [wiki:Getting-Started/Symbian Getting Started for Symbian], note that VAS is only available starting from PJSIP version 1.4.
+ 1. [http://wiki.forum.nokia.com/index.php/SDK_API_Plugin SDK API Plug-in] corresponding to each main SDK.
+ 2. You need a '''Symbian Developer Certificate''' of type Open Signed Offline and with valid Publisher ID to install the application that uses VAS on the device. VAS requires '''MultimediaDD''' capability and this capability is among the restricted capabilities so the application needs to be signed with a valid developer certificate to use the capability. The signing options for applications that need these restricted capabilities are Open Signed Offline or Certified Signed. Please see [http://www.symbiansigned.com Symbian Signed website] for more detail.
+
+== Building Steps ==
+Here are a few steps to build PJSIP with VAS support:
+ 1. Specify that sound device implementation is using VAS, and turn off MDA and APS i.e in {{{config_site.h}}}:
+ {{{
+#if defined(PJ_SYMBIAN) || PJ_SYMBIAN==1
+#   define PJMEDIA_AUDIO_DEV_HAS_SYMB_VAS	1
+#   define PJMEDIA_AUDIO_DEV_HAS_SYMB_APS	0
+#   define PJMEDIA_AUDIO_DEV_HAS_SYMB_MDA	0
+#endif
+ }}}
+ 1. Specify the VAS version in {{{config_site.h}}}, e.g:
+{{{
+/**
+ * This setting controls Symbian VAS version to be used. Currently, valid
+ * values are only 1 (for VAS 1.0) and 2 (for VAS 2.0).
+ *
+ * Default: 1 (VAS version 1.0)
+ */
+#   define PJMEDIA_AUDIO_DEV_SYMB_VAS_VERSION	1
+}}}
+ S60 5th edition uses VAS 2.0 while the previous platforms (S60 3rd edition FP1 & FP2) use VAS 1.0. Please see [http://discussion.forum.nokia.com/forum/showthread.php?p=599381 this] to use VAS 2.0 on S60 3rd edition FP1 and FP2 (haven't tested this ourselves though).
+ 
+ 3. Activating VAS in each MMP
+      Edit {{{symbian_ua.mmp}}} (and {{{symbian_ua_gui.mmp}}} if you are using it):
+      {{{
+      #define SND_HAS_VAS	1
+      #define SND_HAS_APS	0
+      #define SND_HAS_MDA	0
+      }}}
+ 4. Clean and rebuild the whole project. Please note that WINSCW target doesn't seem to support VAS.
+ 5. Make the installer (.sis file) for the application.
+
+
+== Installation ==
+ 1. Install VAS Server '''VoIPAudioSrvc_xxxx.sisx''' to device, the installer comes with the VAS SDK package i.e in folder '''!InstallToDevice''', you will need to do this only once for each device. This step is '''not required for S60 5th edition''' devices since VAS is already bundled in the firmware.
+ 1. Sign the application installer with VAS support with '''Developer Certificate using Open Signed Offline/with Publisher ID'''.
+ 1. Install the application to the device.
+
+
+== Developing Application with VAS Support ==
+ 1. Link the application to VAS library, i.e:
+ {{{
+LIBRARY		VoIPAudioIntfc.lib
+ }}}
+ 1. Add MultimediaDD capability to your application, i.e. in application MMP:
+ {{{
+CAPABILITY	MultimediaDD ...
+ }}}
+
+There are some notes for developing application with VAS support:
+ - There seems binary compatibility issue among Symbian OS versions, you will have to use appropriate '''SDK API Plug-in''' and '''VoIPAudioSrvc_xxxx.sisx''' for each OS version.
+ 
+
+== Limitations ==
+ - Currently, this VAS wrapper can only work in S60 3rd edition device that supports G.711, which perhaps means all S60 3rd & 5th edition devices.
+ - VAS features of DTMF and ringtone are not implemented.
+
+
+== Common Problems ==
+ - G729 codec is missing, while other built-in VAS codecs (G711, AMR-NB, ILBC) seem to be detected fine, e.g: listed in the generated SDP offer. This can be caused by inconsistent VAS versions used in the build and the service installation (on device). Also do not forget to set PJMEDIA_AUDIO_DEV_SYMB_VAS_VERSION macro setting appropriately.

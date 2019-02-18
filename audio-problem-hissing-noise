@@ -1,0 +1,8 @@
+= Audio Problem: Soft/Quiet Noise =
+
+[[TracNav(Sound_Problems/TOC)]]
+
+Checklists:
+ 1. [wiki:audio-check-loopback Check whether you have this noise when looping the microphone to the speaker locally]. If yes, then the noise is probably introduced by your sound device (it's quite common with onboard sound adapters).
+ 1. Check that you're using the latest SVN version of the libraries. We fixed soft/quiet noise problem with PCMA codec on revision r838 which fixed ticket #26. This patch is incorporated in version release 0.5.10.
+ 1. There is a [wiki:audio-upsampling-problem known problem with upsampling], causing noise to be introduced when upsampling the media.

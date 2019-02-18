@@ -1,0 +1,13 @@
+= Audio Problem: Unable to hear voice in local speaker =
+
+[[TracNav(Sound_Problems/TOC)]]
+
+Checklists:
+ 1. [wiki:audio-check-correct-device Check that the correct device is being used].
+ 1. Check that no other application is using the devices. It is common to not be able to use sound device when other application is using the device.
+ 1. [wiki:audio-check-loopback Check that speaker is functioning properly by Looping-back Microphone to Speaker device].
+ 1. [wiki:audio-check-play You can also check by Playing a WAV File to Speaker].
+ 1. [wiki:audio-check-rx-rtp Check that Incoming RTP Packets are Indeed Received by Local Host]
+ 1. [wiki:sound-problems/Getting_Around_Nat Getting Around NAT]
+ 1. [wiki:audio-check-conf-connection Check that the Call is Connected to the Sound Device in the Conference Bridge].
+ 1. [wiki:audio-check-cpu Check that CPU Utilization is not Too High]

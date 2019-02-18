@@ -1,0 +1,31 @@
+= Embedded =
+----
+[[TracNav(pjsipcom/TOC)]]
+
+Benefits:
+ * Royalty-Free, Source Code Provided
+ * Compact and Configurable
+ * Documentation
+ * Porting guide (for unsupported operating systems)
+ * Version upgrades
+ * Extensive samples with easy to use browser
+ * Support, by developers for developer
+ * Turnkey solutions by partners
+
+Supports
+ * Supported processors:
+   * ARM
+   * Blackfin
+ * Supported OS:
+   * uClinux
+   * Linux
+   * RTEMS
+   * Windows CE
+ * BSP for Linux (Windows?):
+   * ARM uClinux
+   * Blackfin uClinux
+
+
+Datasheet:
+ * blah
+

@@ -1,0 +1,47 @@
+'''[wiki:Audio_Device/Tests Sound Device Tests]'''
+
+'''Table of Contents:'''
+
+[[PageOutline(2-3,,inline)]]
+
+----
+
+= SoundMAX Integrated Digital Audio =
+
+== Hardware ==
+||Name:|| ||
+||System:|| HP d230 MT (DQ357T) Desktop PC,Windows XP SP2, P4 2.6GHz, 1GB RAM ||
+||Vendor:|| ||
+||Chipset:|| ||
+||Driver:|| Microsoft, 7/1/2001, ver 5.1.2535.0||
+
+
+== Results ==
+
+=== Test Date: 25/02/2008: ===
+
+Software:
+ * PJMEDIA, !PortAudio WMME, version 0.8-trunk date 25/02/2008, Release version
+
+Results:
+||                          || 8 HKz || 16 KHz || 44.1KHz || 48 KHz ||
+|| Play jitter (min/avg/max)|| || || || ||
+|| Rec jitter (min/avg/max) || || || || ||
+|| Drifts (samples/sec)     || || || || ||
+
+==== Test logs ====
+@8KHz:
+{{{
+}}}
+
+@16KHz:
+{{{
+}}}
+
+@44.1KHz:
+{{{
+}}}
+
+@48KHz:
+{{{
+}}}

@@ -1,0 +1,13 @@
+
+|| '''Features''' || '''Stable''' (0.5.x, 0.6.x) || '''Development''' (0.7.x, 0.9.x) ||
+|| [http://www.pjsip.org/pjsip/docs/html/index.htm PJSIP] and [http://www.pjsip.org/pjmedia/docs/html/index.htm PJMEDIA] || Yes || Yes ||
+|| [http://www.pjsip.org/pjlib-util/docs/html/group__PJLIB__UTIL__STUN__CLIENT.htm Simple STUN Client]|| Yes || Yes ||
+|| Speex version and date || !r12136 2006/11 || !r12832 2007/04 ||
+|| !PortAudio version and date || v19 ~2005 || !r1198 2007/05 ||
+|| [http://www.pjsip.org/pjnath/docs/html/index.htm PJNATH] || || Yes ||
+|| [http://www.pjsip.org/pjnath/docs/html/index.htm#PJNATH_STUN STUN and TURN Library] ||  || Yes ||
+|| [http://www.pjsip.org/pjnath/docs/html/index.htm#PJNATH_ICE ICE Implementation] ||  || Yes ||
+|| Windows, Linux, uCLinux, and MacOS Port || Yes || Yes ||
+|| WinCE and Windows Mobile Port   || Yes || Yes ||
+|| [http://www.pjsip.org/sip_symbian.htm Symbian Port] ||  || Yes ||
+|| RTEMS Port || Yes || ./configure-legacy currently broken ||

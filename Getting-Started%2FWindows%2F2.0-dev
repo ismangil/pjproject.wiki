@@ -1,0 +1,24 @@
+Requirements:
+
+ 1. !DirectShow SDK, included in Windows SDK. The minimum component required within the SDK is ''Windows Development Headers and Libraris'' and ''Samples''. As there are several versions of SDK we found they have different issues:
+
+  a. If you don't need Windows 7 features, the recommended SDK is [http://www.microsoft.com/downloads/en/details.aspx?FamilyID=ff6467e6-5bba-4bf5-b562-9199be864d29 Windows SDK Update for Windows Vista]. This is because it doesn't have [wiki:FAQ#vs2008 IP Helper API header bug].
+  a. If you need Windows 7 features then use [http://www.microsoft.com/downloads/en/confirmation.aspx?FamilyID=6B6C21D2-2006-4AFA-9702-529FA782D63B Windows SDK for Windows 7 and .NET Framework 4] and follow the instructions on [wiki:FAQ#vs2008 fixing IP Helper API header bug]. Also if you are using Visual Studio 2005 then you will need to patch it using [http://support.microsoft.com/kb/949009/ MS Knowledge Base 949009]
+
+http://www.microsoft.com/downloads/details.aspx?familyid=0baf2b35-c656-4969-ace8-e4c0c0716adb&displaylang=en
+
+ 1. Add the include and lib directories path to Visual Studio configuration.
+ 1. Look for the Baseclasses project, and add the include path to Visual Studio configuration. Important: the include path for the baseclasses must be higher than Windows SDK include path.
+ 1. In the property of the Baseclasses project, change the code generation to Multi-threaded Debug, instead of the default Multi-threaded DLL. 
+ 1. Compile the baseclasses project in the samples, and add the resulting library to the path of Visual Studio configuration
+
+[http://www.libsdl.org/release/SDL-devel-1.2.14-VC8.zip SDL 1.2 Win32 Development Li braries]. Unzip and add the include and lib directories path to Visual Studio configuration. Add the lib path to the PATH environment variable.
+
+ffmpeg dev lib from http://www.pjsip.org/tmp/ffmpeg-dev-gcc4.zip Unzip and add the include and lib directories path to Visual Studio configuration. Add the bin path to the PATH environment variable.
+
+config_site.h:
+{{{
+#define PJMEDIA_HAS_FFMPEG 1
+#define PJMEDIA_VIDEO_DEV_HAS_SDL 1
+#define PJMEDIA_VIDEO_DEV_HAS_DSHOW 1
+}}}

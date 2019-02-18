@@ -1,0 +1,23 @@
+= Getting Started: Building and Using PJSIP and PJMEDIA =
+[[TracNav(Getting-Started/TOC)]]
+
+ * For any questions, they may already be answered on our [wiki:FAQ Frequently Asked Questions] page.
+
+
+
+ * If you are developing on desktop platforms:
+   * [wiki:Getting-Started/Windows Microsoft Windows]
+   * [wiki:Getting-Started/Autoconf Linux]
+   * [wiki:Getting-Started/Autoconf MacOS X]
+   * Python, Java, and C++ using [http://www.pjsip.org/docs/book-latest/html/index.html PJSUA2]
+
+ * If you are developing on mobile platforms:
+   * [wiki:Getting-Started/iPhone iOS: Apple iPhone, iPad, and iPod Touch]
+   * [wiki:Getting-Started/Android Android], such as Google Nexus phones.
+   * [wiki:Getting-Started/Windows-Phone UWP and Windows Phone 8]
+   * [wiki:Getting-Started/Symbian Symbian]
+   * [wiki:Getting-Started/BB10 BlackBerry 10 (BB10)]
+   * [wiki:Getting-Started/Windows-Mobile Windows Mobile]
+   
+
+ * If your platform is not mentioned above, [wiki:Getting-Started/Other-Platforms Building for Other Plaforms] page.

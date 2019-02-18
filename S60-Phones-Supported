@@ -1,0 +1,81 @@
+[[TracNav(Getting-Started/TOC)]]
+In this page there are the list of all tested, supported and unsupported phones. If the '''Supported''' field is blank, it means we have not received any test reports on it, it does not mean it is not supported.
+
+== Symbian S60 3rd. Ed (Initial Release) ==
+||'''Model'''||'''Supported'''||'''Notes'''||'''OS version'''||
+||[http://www.forum.nokia.com/devices/E50 Nokia E50]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/E60 Nokia E60]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/E61 Nokia E61]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/E61i Nokia E61i]||Yes||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/E62 Nokia E62]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/E70 Nokia E70]||Yes||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/E65 Nokia E65]||Yes||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N71 Nokia N71]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N73 Nokia N73]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N77 Nokia N77]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N80 Nokia N80]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N92 Nokia N92]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N93 Nokia N93]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N93i Nokia N93i]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N91 Nokia N91]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/N91_8GB Nokia N91 8GB]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/5500 Nokia 5500]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+||[http://www.forum.nokia.com/devices/3250 Nokia 3250]||||||Symbian OS v9.1, S60 3rd Ed. (initial release)||
+
+== Symbian S60 3rd. Ed FP1 ==
+||'''Model'''||'''Supported'''||'''Notes'''||'''OS version'''||
+
+
+||[http://www.forum.nokia.com/devices/E51 Nokia E51(215.06) TIM brand - fw 100.34.20 - 29/09/2007]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/E51 Nokia E51 (01) - fw 200.34.36 - 24/04/2008]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/E62 Nokia E62]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+
+||[http://www.forum.nokia.com/devices/E66 Nokia E66]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/E71 Nokia E71]||Yes||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/E90_Communicator Nokia E90 Communicator]||Yes||||Symbian OS v9.2, S60 3rd Ed. FP1||
+
+||[http://www.forum.nokia.com/devices/N76 Nokia N76]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/N81 Nokia N81]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/N81_8GB Nokia N81 8GB]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+
+||[http://www.forum.nokia.com/devices/N82 Nokia N82]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/N93i Nokia N93i]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+||[http://www.forum.nokia.com/devices/N95 Nokia N95]||Yes||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/N95_8GB Nokia N95 8GB]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/N95-3_NAM Nokia N95-3 NAM]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+
+||[http://www.forum.nokia.com/devices/6110_Navigator Nokia 6110 Navigator]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/6120_classic Nokia 6120 classic]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/6121_classic Nokia 6121 classic]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/6290 Nokia 6290 classic]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+||[http://www.forum.nokia.com/devices/5700_XpressMusic Nokia 5700_XpressMusic]||||||Symbian OS v9.2, S60 3rd Ed. FP1||
+
+== Symbian S60 3rd. Ed FP2 ==
+||'''Model'''||'''Supported'''||'''Notes'''||'''OS version'''||
+
+||[http://www.forum.nokia.com/devices/N78 Nokia N78]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+||[http://www.forum.nokia.com/devices/N77 Nokia N77]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+||[http://www.forum.nokia.com/devices/N79 Nokia N79]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+||[http://www.forum.nokia.com/devices/N85 Nokia N85]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+||[http://www.forum.nokia.com/devices/N96 Nokia N96]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+||[http://www.forum.nokia.com/devices/N96-3 Nokia N96-3]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+||[http://www.forum.nokia.com/devices/6650 Nokia 6650]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+||[http://www.forum.nokia.com/devices/5320_XpressMusic Nokia 5320_XpressMusic]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+||[http://www.forum.nokia.com/devices/6220_classic Nokia 6220 classic]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+||[http://www.forum.nokia.com/devices/6210_Navigator Nokia 6210_Navigator]||||||Symbian OS v9.3, S60 3rd Ed. FP2||
+
+== Symbian S60 5th. Ed ==
+||'''Model'''||'''Supported'''||'''Notes'''||'''OS version'''||
+
+||[http://www.forum.nokia.com/devices/5530_XpressMusic Nokia 5530 XpressMusic]||||||Symbian OS v9.4, S60 5th Ed.||
+||[http://www.forum.nokia.com/devices/5800_XpressMusic Nokia 5800 XpressMusic]||Yes||||Symbian OS v9.4, S60 5th Ed.||
+||[http://www.forum.nokia.com/devices/N97 Nokia N97]||||||Symbian OS v9.4, S60 5th Ed.||
+
+
+

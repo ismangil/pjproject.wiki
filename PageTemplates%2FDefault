@@ -1,0 +1,26 @@
+{{{
+#!html
+<!-- MAIN TABLE START -->
+<table border=0 width="90%" align="center"><tr><td>
+}}}
+
+= Title =
+
+'''Table of Contents'''
+[[PageOutline(2-3,,inline)]]
+
+Introduction...
+
+[[BR]]
+
+== Section 1 ==
+
+bla bla bla
+
+
+{{{
+#!html
+<!-- MAIN TABLE END -->
+</td></tr></table>
+}}}
+
